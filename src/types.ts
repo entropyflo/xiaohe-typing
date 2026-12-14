@@ -3,7 +3,7 @@ export type InputMode = 'direct' | 'ime';
 export type HintLevel = 'full' | 'smart' | 'blind';
 export type ErrorMode = 'strict' | 'flow';
 export type PracticeStage = 'drill' | 'words' | 'articles' | 'weakness' | 'custom';
-export type SoundPreset = 'thock' | 'clicky' | 'off';
+export type SoundPreset = 'thock' | 'clicky' | 'typewriter' | 'off';
 
 export type EndCondition =
   | { type: 'time'; seconds: 30 | 60 | 120 }

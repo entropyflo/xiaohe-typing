@@ -41,7 +41,7 @@ import type {
   UserSettings,
 } from '@/types';
 
-const SOUND_ORDER: SoundPreset[] = ['thock', 'clicky', 'off'];
+const SOUND_ORDER: SoundPreset[] = ['thock', 'clicky', 'typewriter', 'off'];
 
 export function App() {
   const [persisted, setPersisted] = useState<PersistedData>(() =>

@@ -31,6 +31,7 @@ const THEMES: { id: ThemeId; label: string; swatch: string; ring: string }[] = [
 const SOUND_LABELS: Record<SoundPreset, string> = {
   thock: '麻将音',
   clicky: '清脆青轴',
+  typewriter: '老式打字机',
   off: '静音',
 };
 
